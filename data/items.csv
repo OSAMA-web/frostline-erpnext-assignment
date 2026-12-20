@@ -1,0 +1,12 @@
+Item Code,Item Name,Item Group,Stock UOM,Has Batch No,Has Expiry Date,HSN,GST Percent,Valuation Rate,Default Warehouse
+RM-SMP,Skimmed milk powder,Raw Material,kg,No,No,0402,5,300,Raw Material Store - FIC
+RM-SUGAR,Sugar,Raw Material,kg,No,No,1701,5,45,Raw Material Store - FIC
+RM-BUTTER,White butter,Raw Material,kg,No,No,0405,5,550,Raw Material Store - FIC
+RM-MNG-PULP,Mango pulp,Raw Material,kg,Yes,Yes,2008,12,80,Raw Material Store - FIC
+RM-VAN-ESS,Vanilla essence,Raw Material,Litre,No,No,3302,18,2000,Raw Material Store - FIC
+RM-COCOA,Cocoa powder,Raw Material,kg,No,No,1805,5,400,Raw Material Store - FIC
+PM-TUB-4L,4 litre tub,Packaging,Nos,No,No,3923,18,12,Packaging Store - FIC
+PM-LID,Lid,Packaging,Nos,No,No,3923,18,3,Packaging Store - FIC
+FG-VAN-4L,Vanilla ice cream 4 litre,Finished Goods,Nos,Yes,Yes,2105,18,,Finished Goods - FIC
+FG-MNG-4L,Mango ice cream 4 litre,Finished Goods,Nos,Yes,Yes,2105,18,,Finished Goods - FIC
+FG-CHO-4L,Chocolate ice cream 4 litre,Finished Goods,Nos,Yes,Yes,2105,18,,Finished Goods - FIC

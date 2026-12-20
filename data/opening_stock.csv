@@ -1,0 +1,9 @@
+Item Code,Warehouse,Qty,Valuation Rate,Batch No,Expiry Date
+RM-SMP,Raw Material Store - FIC,10,300,,
+RM-SUGAR,Raw Material Store - FIC,10,45,,
+RM-BUTTER,Raw Material Store - FIC,8,550,,
+RM-MNG-PULP,Raw Material Store - FIC,10,80,PULP-001,2027-06-30
+RM-VAN-ESS,Raw Material Store - FIC,1,2000,,
+RM-COCOA,Raw Material Store - FIC,2,400,,
+PM-TUB-4L,Packaging Store - FIC,20,12,,
+PM-LID,Packaging Store - FIC,20,3,,

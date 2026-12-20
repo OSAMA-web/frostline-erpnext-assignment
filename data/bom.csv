@@ -1,0 +1,19 @@
+Finished Item,Component,Qty,UOM,Source Warehouse
+FG-VAN-4L,RM-SMP,0.4,kg,Raw Material Store - FIC
+FG-VAN-4L,RM-SUGAR,0.6,kg,Raw Material Store - FIC
+FG-VAN-4L,RM-BUTTER,0.32,kg,Raw Material Store - FIC
+FG-VAN-4L,RM-VAN-ESS,0.01,Litre,Raw Material Store - FIC
+FG-VAN-4L,PM-TUB-4L,1,Nos,Packaging Store - FIC
+FG-VAN-4L,PM-LID,1,Nos,Packaging Store - FIC
+FG-MNG-4L,RM-SMP,0.4,kg,Raw Material Store - FIC
+FG-MNG-4L,RM-SUGAR,0.6,kg,Raw Material Store - FIC
+FG-MNG-4L,RM-BUTTER,0.32,kg,Raw Material Store - FIC
+FG-MNG-4L,RM-MNG-PULP,0.5,kg,Raw Material Store - FIC
+FG-MNG-4L,PM-TUB-4L,1,Nos,Packaging Store - FIC
+FG-MNG-4L,PM-LID,1,Nos,Packaging Store - FIC
+FG-CHO-4L,RM-SMP,0.4,kg,Raw Material Store - FIC
+FG-CHO-4L,RM-SUGAR,0.6,kg,Raw Material Store - FIC
+FG-CHO-4L,RM-BUTTER,0.32,kg,Raw Material Store - FIC
+FG-CHO-4L,RM-COCOA,0.08,kg,Raw Material Store - FIC
+FG-CHO-4L,PM-TUB-4L,1,Nos,Packaging Store - FIC
+FG-CHO-4L,PM-LID,1,Nos,Packaging Store - FIC

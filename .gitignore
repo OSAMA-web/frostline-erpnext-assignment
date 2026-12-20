@@ -1,0 +1,9 @@
+*.mp4
+*.mov
+*.MOV
+*.m4a
+rec_sid.txt
+video-tools/clip*/
+video-tools/fin/
+video-tools/profile-*/
+.DS_Store
